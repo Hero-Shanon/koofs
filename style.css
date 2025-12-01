@@ -1,0 +1,134 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    color: #f5f1e6; /* soft beige */
+    background: #000;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND IMAGE (REPLACE URL) */
+.background {
+    position: fixed;
+    inset: 0;
+    background: url("/bg.jpeg") ;
+    filter: brightness(0.35);
+    z-index: -1;
+    background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgb(43, 43, 43);
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 25px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(6px);
+    background: rgba(0,0,0,0.45);
+    border-bottom: 1px solid rgba(255,215,0,0.15); /* gold tint */
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    color: #d9c7a3; /* champagne beige */
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #d4af37; /* luxurious gold */
+}
+
+/* NAV LINKS */
+.navbar nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #d9c7a3;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #d4af37; /* gold */
+}
+
+/* HERO */
+.hero {
+    margin-top: 120px;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 64px;
+    font-weight: 800;
+    color: #f3e8d2; /* warm beige */
+    text-shadow: 0 0 12px rgba(0,0,0,0.6);
+}
+
+.hero p {
+    font-size: 22px;
+    color: #e2d5bd;
+    margin-top: 10px;
+}
+
+/* SECTION TITLE */
+.section-title h2 {
+    margin: 30px 50px 10px;
+    font-size: 28px;
+    color: #d4af37; /* gold */
+    border-left: 4px solid #d4af37;
+    padding-left: 12px;
+}
+
+/* MEMBER GRID */
+.members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    padding: 30px 50px;
+    gap: 30px;
+}
+
+.card {
+    height: 320px;
+    background: rgba(30, 20, 15, 0.55);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+    letter-spacing: 1px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    transition: transform 0.3s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    font-size: 20px;
+    color: #f1e8d7;
+    text-align: center;
+}
